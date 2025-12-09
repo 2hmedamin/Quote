@@ -1,0 +1,52 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.quote {
+    background-image: url(../image/wallpaperflare.com_wallpaper\ \(20\).jpg);
+    height: 100vh;
+    background-position: center center;
+    background-size: cover;
+}
+
+h1 {
+    font-size: 80px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: #9B5DE5;
+}
+
+p {
+    font-size: 35px;
+    font-family: 'Times New Roman', Times, serif;
+    color: #FEE440;
+}
+
+button {
+    margin: 20px 0px;
+    padding: 15px 30px !important;
+    background-color: dimgrey;
+    color: #9B5DE5 !important;
+    font-weight: bold;
+    padding: 30px 80px;
+    border-radius: 20%;
+    border: 3px solid dimgrey !important;
+}
+
+button:hover {
+    background-color: #9a5de56e !important;
+    border: 3px solid #9B5DE5 !important;
+    color: white !important;
+    font-size: 20px;
+    transition: all 1s;
+}
+
+.name {
+    font-size: 24px;
+    color: white;
+}
+
+.author {
+    color: #9B5DE5;
+}
